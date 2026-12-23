@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as r,a2 as o}from"./chunks/framework.BaCMAa8q.js";const _=JSON.parse('{"title":"后端系统","description":"","frontmatter":{},"headers":[],"relativePath":"backend.md","filePath":"backend.md"}'),n={name:"backend.md"};function i(c,a,d,h,l,s){return t(),r("div",null,[...a[0]||(a[0]=[o("",10)])])}const f=e(n,[["render",i]]);export{_ as __pageData,f as default};

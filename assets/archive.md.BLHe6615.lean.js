@@ -1,0 +1,1 @@
+import{_ as a,o as e,c as r,a2 as d}from"./chunks/framework.BaCMAa8q.js";const m=JSON.parse('{"title":"文章归档","description":"","frontmatter":{},"headers":[],"relativePath":"archive.md","filePath":"archive.md"}'),o={name:"archive.md"};function h(i,t,n,_,c,s){return e(),r("div",null,[...t[0]||(t[0]=[d("",3)])])}const p=a(o,[["render",h]]);export{m as __pageData,p as default};

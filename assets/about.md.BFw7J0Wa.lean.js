@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as r,a2 as o}from"./chunks/framework.BaCMAa8q.js";const u=JSON.parse('{"title":"关于本站","description":"","frontmatter":{},"headers":[],"relativePath":"about.md","filePath":"about.md"}'),l={name:"about.md"};function i(h,a,n,s,d,_){return t(),r("div",null,[...a[0]||(a[0]=[o("",7)])])}const p=e(l,[["render",i]]);export{u as __pageData,p as default};

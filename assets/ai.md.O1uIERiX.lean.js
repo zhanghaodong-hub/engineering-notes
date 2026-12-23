@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as r,a2 as i}from"./chunks/framework.BaCMAa8q.js";const _=JSON.parse('{"title":"AI 工程","description":"","frontmatter":{},"headers":[],"relativePath":"ai.md","filePath":"ai.md"}'),o={name:"ai.md"};function n(h,a,l,s,p,c){return t(),r("div",null,[...a[0]||(a[0]=[i("",10)])])}const f=e(o,[["render",n]]);export{_ as __pageData,f as default};
